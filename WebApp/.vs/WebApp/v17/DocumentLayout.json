@@ -1,0 +1,419 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\controllers\\participantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:controllers\\participantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\repositories\\participantsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:repositories\\participantsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\repositories\\iparticipantsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:repositories\\iparticipantsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\repositories\\ieventsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:repositories\\ieventsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\repositories\\eventsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:repositories\\eventsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\webapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:webapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\services\\eventsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:services\\eventsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\services\\ieventsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:services\\ieventsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\services\\iparticipantsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:services\\iparticipantsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\services\\participantsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:services\\participantsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\dtos\\createparticipantrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:dtos\\createparticipantrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\dtos\\participantresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:dtos\\participantresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\dtos\\eventresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:dtos\\eventresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\dtos\\updateparticipantrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:dtos\\updateparticipantrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\models\\eventitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:models\\eventitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\dtos\\updateeventrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:dtos\\updateeventrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\dtos\\createeventrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:dtos\\createeventrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|c:\\users\\user1\\documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\webapp\\models\\participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEA89C4B-C0D6-435B-8616-1F0C1111C40C}|WebApp.csproj|solutionrelative:models\\participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:22:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:26:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:28:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:27:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:42:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:43:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:41:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:40:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T18:11:06.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ParticipantsController.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Controllers\\ParticipantsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ParticipantsController.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Controllers\\ParticipantsController.cs",
+              "RelativeToolTip": "Controllers\\ParticipantsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T18:09:37.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEventsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Repositories\\IEventsRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IEventsRepository.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Repositories\\IEventsRepository.cs",
+              "RelativeToolTip": "Repositories\\IEventsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:33:02.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EventsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Repositories\\EventsRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\EventsRepository.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Repositories\\EventsRepository.cs",
+              "RelativeToolTip": "Repositories\\EventsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:33:20.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IParticipantsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Repositories\\IParticipantsRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\IParticipantsRepository.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Repositories\\IParticipantsRepository.cs",
+              "RelativeToolTip": "Repositories\\IParticipantsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:32:30.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "Controllers\\EventsController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:11:47.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Data\\DataContext.cs",
+              "RelativeDocumentMoniker": "Data\\DataContext.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Data\\DataContext.cs",
+              "RelativeToolTip": "Data\\DataContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T18:03:47.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WebApp.csproj",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\WebApp.csproj",
+              "RelativeDocumentMoniker": "WebApp.csproj",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\WebApp.csproj",
+              "RelativeToolTip": "WebApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-07T18:03:23.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ParticipantsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Repositories\\ParticipantsRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ParticipantsRepository.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Repositories\\ParticipantsRepository.cs",
+              "RelativeToolTip": "Repositories\\ParticipantsRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:32:41.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EventsService.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Services\\EventsService.cs",
+              "RelativeDocumentMoniker": "Services\\EventsService.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Services\\EventsService.cs",
+              "RelativeToolTip": "Services\\EventsService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAwBoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:30:36.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IEventsService.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Services\\IEventsService.cs",
+              "RelativeDocumentMoniker": "Services\\IEventsService.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Services\\IEventsService.cs",
+              "RelativeToolTip": "Services\\IEventsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:30:21.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ParticipantsService.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Services\\ParticipantsService.cs",
+              "RelativeDocumentMoniker": "Services\\ParticipantsService.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Services\\ParticipantsService.cs",
+              "RelativeToolTip": "Services\\ParticipantsService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:51:38.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IParticipantsService.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Services\\IParticipantsService.cs",
+              "RelativeDocumentMoniker": "Services\\IParticipantsService.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Services\\IParticipantsService.cs",
+              "RelativeToolTip": "Services\\IParticipantsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:31:12.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EventResponse.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\DTOs\\EventResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\EventResponse.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\DTOs\\EventResponse.cs",
+              "RelativeToolTip": "DTOs\\EventResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:25:06.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ParticipantResponse.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\DTOs\\ParticipantResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\ParticipantResponse.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\DTOs\\ParticipantResponse.cs",
+              "RelativeToolTip": "DTOs\\ParticipantResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:24:37.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateParticipantRequest.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\DTOs\\UpdateParticipantRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\UpdateParticipantRequest.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\DTOs\\UpdateParticipantRequest.cs",
+              "RelativeToolTip": "DTOs\\UpdateParticipantRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:22:51.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateParticipantRequest.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\DTOs\\CreateParticipantRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\CreateParticipantRequest.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\DTOs\\CreateParticipantRequest.cs",
+              "RelativeToolTip": "DTOs\\CreateParticipantRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:21:59.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EventItem.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Models\\EventItem.cs",
+              "RelativeDocumentMoniker": "Models\\EventItem.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Models\\EventItem.cs",
+              "RelativeToolTip": "Models\\EventItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:14:57.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UpdateEventRequest.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\DTOs\\UpdateEventRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\UpdateEventRequest.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\DTOs\\UpdateEventRequest.cs",
+              "RelativeToolTip": "DTOs\\UpdateEventRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:20:54.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateEventRequest.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\DTOs\\CreateEventRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\CreateEventRequest.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\DTOs\\CreateEventRequest.cs",
+              "RelativeToolTip": "DTOs\\CreateEventRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:20:14.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Participant.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Models\\Participant.cs",
+              "RelativeDocumentMoniker": "Models\\Participant.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E8\u05D1\u05E7\u05D9 \u05DC\u05D9\u05DE\u05D5\u05D3\u05D9\u05DD\\WebApp\\Models\\Participant.cs",
+              "RelativeToolTip": "Models\\Participant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T17:16:06.422Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
